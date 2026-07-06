@@ -1,0 +1,29 @@
+{
+    "groups": [],
+    "users": [
+        {
+            "group_id": null,
+            "name": "Test Admin",
+            "email": "admin@example.com",
+            "phone": "0700000000",
+            "password_hash": "$2y$12$8\/ug5Gkf6JTC8mZXBIxGWeuoi4gwJqSpj18TBUR0pO89a\/jZBX0yS",
+            "role": "superadmin",
+            "id": 1,
+            "created_at": "2026-06-30 13:28:22"
+        }
+    ],
+    "members": [],
+    "contributions": [],
+    "loans": [],
+    "meetings": [],
+    "fines": [],
+    "counters": {
+        "groups": 0,
+        "users": 1,
+        "members": 0,
+        "contributions": 0,
+        "loans": 0,
+        "meetings": 0,
+        "fines": 0
+    }
+}

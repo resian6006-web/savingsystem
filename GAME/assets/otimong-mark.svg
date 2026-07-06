@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" aria-labelledby="title desc">
+  <title id="title">Otimong Savings mark</title>
+  <desc id="desc">Layered savings bowls and ledger lines.</desc>
+  <rect width="240" height="160" rx="14" fill="#f3efe6"/>
+  <circle cx="70" cy="78" r="38" fill="#2f6f73"/>
+  <circle cx="86" cy="72" r="38" fill="#e0a93f"/>
+  <circle cx="102" cy="78" r="38" fill="#bd4d3a"/>
+  <path d="M52 86c18 18 80 18 100 0v12c-8 20-92 20-100 0z" fill="#113b3f"/>
+  <path d="M138 46h48c9 0 16 7 16 16v54c0 9-7 16-16 16h-48c-9 0-16-7-16-16V62c0-9 7-16 16-16z" fill="#ffffff"/>
+  <path d="M140 68h42M140 86h42M140 104h30" stroke="#2f6f73" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="190" cy="112" r="16" fill="#e0a93f"/>
+  <path d="M184 112h12M190 106v12" stroke="#113b3f" stroke-width="5" stroke-linecap="round"/>
+</svg>
